@@ -74,8 +74,8 @@ Authorization: Bearer <token>
 1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/Heitor-Guimaraes/finallyEcommerce.git
-   cd finallyEcommerce
+   git clone https://github.com/Heitor-Guimaraes/ecommerce-api.git
+   cd ecommerce-api
    ```
 
 2. Crie o banco no MySQL:
